@@ -10,14 +10,14 @@ export const DADOS_PRODUTOS = [
     id: '2',
     nome: 'Headphone Bluetooth 5.0',
     preco: 'R$ 199,00',
-    imagem: 'https://via.placeholder.com/150/3375FF/FFFFFF?text=Headphone',
+    imagem: require('../../assets/nala.jpg'),
     detalhes: 'Bateria com duração de 20 horas, cancelamento de ruído ativo e design dobrável para fácil transporte.'
   },
   {
     id: '3',
     nome: 'Cafeteira Expresso Automática',
     preco: 'R$ 450,00',
-    imagem: 'https://via.placeholder.com/150/C70039/FFFFFF?text=Cafeteira',
+    imagem: require('../../assets/nala.jpg'),
     detalhes: 'Prepara cafés expressos, cappuccinos e lattes com o toque de um botão. Inclui moedor de grãos integrado.'
   }
 ];

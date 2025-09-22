@@ -6,6 +6,7 @@ import { DrawerParamList } from '../navigations/NavegacaoDrawer';
 import { Produto } from '../navigations/NavegacaoDrawer';
 
 
+
 type Props = DrawerScreenProps<DrawerParamList, 'Catalogo'>;
 
 export function CatalogoScreen({ navigation }: Props) {
@@ -15,7 +16,7 @@ export function CatalogoScreen({ navigation }: Props) {
       style={styles.card}
       onPress={() => navigation.navigate('Detalhes', { produto: item })}
     >
-      <Image source={{ uri: item.imagem }} style={styles.imagem} />
+      <Image source={item.imagem} style={styles.imagem}  />
       <View style={styles.info}>
         <Text style={styles.nome}>{item.nome}</Text>
         <Text style={styles.preco}>{item.preco}</Text>

@@ -1,12 +1,13 @@
 import { createDrawerNavigator } from '@react-navigation/drawer';
 import { CatalogoScreen } from '../screens/CatalogoScreen';
 import { DetalhesScreen } from '../screens/DetalhesScreen';
+import { ImageSourcePropType } from 'react-native'; 
 
 export type Produto = {
   id: string;
   nome: string;
   preco: string;
-  imagem: string;
+  imagem: ImageSourcePropType;
   detalhes: string;
 }
 

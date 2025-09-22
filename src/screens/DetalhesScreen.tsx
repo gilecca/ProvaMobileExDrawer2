@@ -3,7 +3,6 @@ import { View, Text, Image, StyleSheet, Button } from 'react-native';
 import type { DrawerScreenProps } from '@react-navigation/drawer';
 import { DrawerParamList } from '../navigations/NavegacaoDrawer';
 
-// 3. Redefina as Props
 type Props = DrawerScreenProps<DrawerParamList, 'Detalhes'>;
 
 export function DetalhesScreen({ route, navigation }: Props) {
@@ -12,7 +11,7 @@ export function DetalhesScreen({ route, navigation }: Props) {
 
   return (
     <View style={styles.container}>
-      <Image source={{ uri: produto.imagem }} style={styles.imagem} />
+      <Image source={produto.imagem} style={styles.imagem} />
       <Text style={styles.nome}>{produto.nome}</Text>
       <Text style={styles.preco}>{produto.preco}</Text>
       <Text style={styles.detalhes}>{produto.detalhes}</Text>
